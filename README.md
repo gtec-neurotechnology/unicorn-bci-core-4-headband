@@ -36,8 +36,8 @@
 
 [Software](#software)<br/>
 &nbsp;&nbsp;&nbsp;[g.Pype SDK for Python (free)](https://gpype.gtec.at/index.html)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn BCI Core Recorder](https://github.com/unicorn-bi/Unicorn-BCI-Core-Recorder)<br/>
-&nbsp;&nbsp;&nbsp;[Unity Bandpower Interface](https://github.com/unicorn-bi/Unicorn-BCI-Core-Unity-Bandpower-Interface)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn BCI Core Recorder](https://github.com/gtec-neurotechnology/unicorn-bci-core-recorder)<br/>
+&nbsp;&nbsp;&nbsp;[Unity Bandpower Interface](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface)<br/>
 <br/><br/>
 ## Glossary
 <table>
@@ -629,10 +629,10 @@ The declaration of conformity is available on request.
 The [g.Pype SDK for Python](https://gpype.gtec.at/index.html) is the recommended software for the Unicorn BCI Core-4 Headband. It is a node-based pipeline tool for data acquisition, signal processing and visualization, and it is **free** to use.
 
 ### Unicorn BCI Core Recorder
-The [Unicorn BCI Core Recorder](https://github.com/unicorn-bi/Unicorn-BCI-Core-Recorder) also supports the Unicorn BCI Core-4 Headband.
+The [Unicorn BCI Core Recorder](https://github.com/gtec-neurotechnology/unicorn-bci-core-recorder) also supports the Unicorn BCI Core-4 Headband.
 
 ### Unity Bandpower Interface
-The [Unity Bandpower Interface](https://github.com/unicorn-bi/Unicorn-BCI-Core-Unity-Bandpower-Interface) is a Unity plugin for real-time bandpower calculation.
+The [Unity Bandpower Interface](https://github.com/gtec-neurotechnology/unicorn-bci-core-unity-bandpower-interface) is a Unity plugin for real-time bandpower calculation.
 <br>
 <br>
 <br>
